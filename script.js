@@ -8,7 +8,7 @@
         logoUrl: 'trubet777_logo.webp',
         bannerUrl: 'trubet777_banner.webp',
         links: {
-            line: '' // Set the TRUBET777 LINE URL here to enable both links.
+            line: 'https://rebrand.ly/trubet777cs'
         },
         frequency: 'every-load', // Options: 'every-load', 'once-per-session', 'once-per-day'
         debugMode: false,              // Set to true to force show on local development
